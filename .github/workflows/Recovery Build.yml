@@ -64,7 +64,7 @@ jobs:
           bc bison build-essential ccache curl flex g++-multilib gcc-multilib \
           git git-lfs gnupg gperf imagemagick lib32ncurses-dev \
           lib32readline-dev lib32z1-dev libc6-dev-i386 libgl1-mesa-dev \
-          liblz4-tool libncurses-dev libncurses6 libsdl1.2-dev libssl-dev \
+          liblz4-tool libncurses-dev libncurses6 libsdl1.2-dev libssl-dev liblz4-tool libxml2 \
           libxml2 libxml2-utils lz4 lzop pngcrush python3 python-is-python3 \
           rsync schedtool squashfs-tools tar unzip x11proto-core-dev \
           xsltproc zip zlib1g-dev
